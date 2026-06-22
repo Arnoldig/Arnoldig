@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="100%" role="img" aria-label="Arnoldig — vibe coding, legal-tech">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.5" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="230" rx="20" fill="url(#pbg)"/>
+  <g transform="translate(60,70)" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif">
+    <text x="0" y="22" font-size="20" font-weight="600" fill="#7dd3fc" letter-spacing="3">VIBE CODING · LEGAL-TECH</text>
+    <text x="0" y="78" font-size="58" font-weight="800" fill="#ffffff">Arnoldig</text>
+    <text x="0" y="116" font-size="24" font-weight="500" fill="#dbeafe">Разрабатываю procheki.ru — защита прав потребителей</text>
+  </g>
+  <g transform="translate(770,60)" opacity="0.92">
+    <rect x="0" y="0" width="170" height="110" rx="12" fill="#0b1220"/>
+    <circle cx="20" cy="20" r="5" fill="#ef4444"/>
+    <circle cx="38" cy="20" r="5" fill="#f59e0b"/>
+    <circle cx="56" cy="20" r="5" fill="#22c55e"/>
+    <text x="16" y="52" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#7dd3fc">&gt;&#160;claim.pdf</text>
+    <text x="16" y="74" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#86efac">&#160;&#160;готово ✓</text>
+    <text x="16" y="96" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#e2e8f0">499 ₽</text>
+  </g>
+</svg>
