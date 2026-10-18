@@ -24,6 +24,8 @@
 
 🌐 **Сайт:** [procheki.ru](https://procheki.ru)
 
+📚 **Статьи сервиса:** [arnoldig.github.io](https://arnoldig.github.io/)
+
 ---
 
 ## 👋 Hi, I'm Arnoldig
@@ -43,3 +45,5 @@ I build and maintain **[procheki.ru](https://procheki.ru)** — a service that h
 ![vibe coding](https://img.shields.io/badge/vibe_coding-Claude_Code-D97757?style=for-the-badge)
 
 🌐 **Website:** [procheki.ru](https://procheki.ru)
+
+📚 **Service guides:** [arnoldig.github.io](https://arnoldig.github.io/)
